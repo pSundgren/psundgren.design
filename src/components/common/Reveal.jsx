@@ -76,8 +76,10 @@ export const RevealStaggeredInView = ({ children, motionClass, stagger }) => {
         className={motionClass}
         viewport={{ once: true }}
       >
-        {children.map((child) => (
-          <motion.li variants={item}>{child}</motion.li>
+        {children.map((child, index) => (
+          <motion.li key={child?.key ?? index} variants={item}>
+            {child}
+          </motion.li>
         ))}
       </motion.ul>
     </div>

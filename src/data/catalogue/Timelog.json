@@ -1,11 +1,4 @@
 {
-  "fragment": {
-    "id": "time_log",
-    "title": "Time logging app — efficient time logging and absence management for seamless workplace administration",
-    "desc": "With capability gaps with external products, a company decided to develop the product themselves. An app for employees to log and manage their work hours, sick leave, and vacation.",
-    "role": "Product Designer",
-    "link": "/time_log"
-  },
   "page": {
     "title": "Time logging app — efficient time logging and absence management for seamless workplace administration",
     "desc": "With capability gaps with external products, a company decided to develop the product themselves. An app for employees to log and manage their work hours, sick leave, and vacation.",

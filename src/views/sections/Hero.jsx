@@ -73,7 +73,10 @@ export const CatalogueHero = ({ title, desc, roles, img }) => {
         motionClass="flex flex-row flex-wrap items-center justify-center gap-6 "
       >
         {roles.map((role) => (
-          <p className="bg-neutral-100 text-neutral-500 px-4 py-2 rounded-lg text-xs whitespace-nowrap">
+          <p
+            key={role}
+            className="bg-neutral-100 text-neutral-500 px-4 py-2 rounded-lg text-xs whitespace-nowrap"
+          >
             {role}
           </p>
         ))}

@@ -8,7 +8,7 @@ export const ProjectDescription = ({
   research,
   findings,
   result,
-  hideThings,
+  showResearch,
 }) => {
   const tabs = [
     { name: "Research", id: "research", content: research },
@@ -28,7 +28,7 @@ export const ProjectDescription = ({
           </div>
         </div>
       </Section>
-      {!hideThings && (
+      {showResearch && (
         <Section p="py-36">
           <div className="flex flex-col lg:flex-row gap-6 lg:flex-row lg:space-y-0 space-y-14 justify-between">
             {tabs.map(({ id, name, content }) => (

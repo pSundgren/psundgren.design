@@ -105,6 +105,7 @@ export const Colors = ({ type }) => {
             <div className="flex flex-row gap-x-6 items-center justify-between">
               {PROVENTO.map((color, index) => (
                 <div
+                  key={color.name}
                   className={`${color.bg} ${
                     index % 2 === 0 ? "rotate-1" : "-rotate-1"
                   } h-48 w-full flex items-end p-3 rounded-xl shadow`}
@@ -130,6 +131,7 @@ export const Colors = ({ type }) => {
             <div className="flex flex-row gap-x-6 items-center justify-between">
               {WP_TECH.map((color, index) => (
                 <div
+                  key={color.name}
                   className={`${color.bg} ${
                     index % 2 === 0 ? "rotate-1" : "-rotate-1"
                   } h-48 w-full flex items-end p-3 rounded-xl shadow`}
@@ -155,6 +157,7 @@ export const Colors = ({ type }) => {
             <div className="flex flex-row gap-x-6 items-center justify-between">
               {WP_APP.map((color, index) => (
                 <div
+                  key={color.name}
                   className={`${color.bg} ${
                     index % 2 === 0 ? "rotate-1" : "-rotate-1"
                   } h-48 w-full flex items-end p-3 rounded-xl shadow`}
@@ -180,6 +183,7 @@ export const Colors = ({ type }) => {
             <div className="flex flex-row gap-x-6 items-center justify-between">
               {TIME_LOG.map((color, index) => (
                 <div
+                  key={color.name}
                   className={`${color.bg} ${
                     index % 2 === 0 ? "rotate-1" : "-rotate-1"
                   } h-48 w-full flex items-end p-3 rounded-xl shadow`}
@@ -205,6 +209,7 @@ export const Colors = ({ type }) => {
             <div className="flex flex-row gap-x-6 items-center justify-between">
               {TWICEME.map((color, index) => (
                 <div
+                  key={color.name}
                   className={`${color.bg} ${
                     index % 2 === 0 ? "rotate-1" : "-rotate-1"
                   } h-48 w-full flex items-end p-3 rounded-xl shadow`}
@@ -230,6 +235,7 @@ export const Colors = ({ type }) => {
             <div className="flex flex-row gap-x-6 items-center justify-between">
               {STORMER.map((color, index) => (
                 <div
+                  key={color.name}
                   className={`${color.bg} ${
                     index % 2 === 0 ? "rotate-1" : "-rotate-1"
                   } h-48 w-full flex items-end p-3 rounded-xl shadow`}
