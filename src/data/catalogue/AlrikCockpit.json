@@ -1,0 +1,22 @@
+{
+  "page": {
+    "title": "Alrik Cockpit - a new way for a TMS to scale with expontential customer growth",
+    "desc": "Alrik started small, with customers that handled around 10 orders daily. As the compant grew, so did the amount of orders the customers needed to handle. This is the project that made Alrik adapt to that growth.",
+    "roles": ["UX & UI Design", "Front-end Development"],
+    "type": "SaaS web app",
+    "summary": "A new planning interface that made a construction logistics platform work for companies with large fleets and high order volumes.",
+    "overview": "Alrik is a web-based SaaS product for construction logistics. Cockpit is the redesigned interface for the planners who coordinate deliveries. It brings every order, driver and route into one view and uses AI to guide planners toward the best delivery option.",
+    "problem": "The existing product did not sell to, or work for, companies with larger fleets and order volumes. Planning at that scale needed better overview, better filtering and a smarter way to choose between delivery methods.",
+    "myRole": "I was the sole designer and owned the full design process: research, ideation, testing and polished, development-ready designs. When development started, I joined it alongside one other front-end developer. I worked closely with sales, who had strong insight into users, as well as back-end and front-end developers and product managers.",
+    "process": "I gathered input through interviews with planners and usability tests, and drew on the sales team's knowledge of customer needs. Once designs were ready, I rolled out betas to the users who needed the new interface most. Follow-up interviews and close dialogue with them shaped the final product.",
+    "keyFeatures": [
+      "A clear overview of all orders, with filtering that makes planning easier.",
+      "A map showing unplanned orders, drivers and routes.",
+      "Live driver statuses and progress along each route.",
+      "One planning workflow that gathers every delivery method in one place, with AI guidance on the best choice."
+    ],
+    "outcome": "The new interface helped secure deals with very large customers and received overwhelmingly positive feedback. Planners using it saw a 30% cost reduction, thanks to better planning.",
+    "metrics": [{ "label": "Cost reduction for planners", "value": "30%" }],
+    "tools": ["Figma", "React", "TypeScript"]
+  }
+}

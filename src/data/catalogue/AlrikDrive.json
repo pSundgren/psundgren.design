@@ -1,0 +1,32 @@
+{
+  "page": {
+    "title": "Alrik Drive - a mobile app for construction logistics drivers for a TMS company",
+    "desc": "As the TMS company Alrik is expanding their users and services, they needed to replace a third-party app for drivers to fully manage the data and be able to improve usability and increase use range of the app.",
+    "roles": [
+      "Reaserch",
+      "Usability Testing",
+      "UX & UI Design",
+      "App Development"
+    ],
+    "type": "Mobile app",
+    "summary": "A custom mobile app that gives drivers their routes from Alrik Cockpit and replaced a third-party app.",
+    "overview": "Alrik Drive is the driver-facing companion to Cockpit. Drivers see their previous, current and upcoming delivery routes, complete deliveries, and report problems from the field.",
+    "problem": "The company relied on a third-party app that was frequently down, leaving drivers unable to reach customers. It also lacked features drivers needed, and the company had no control over errors or development. A fully custom app would give complete ownership and let us build around what drivers actually asked for.",
+    "myRole": "Same scope as Cockpit. I owned research, design, testing and polished handoff, and took part in development of the React Native app.",
+    "process": "I interviewed drivers and ran workshops with the sales team, who worked closely with drivers and had deep user insight. I also drove several test routes myself to experience the old workflow first-hand. The rollout was careful and staged: extensive internal testing, a handful of beta testers, then a part-by-part rollout. For one month we ran both apps side by side so errors could be handled safely.",
+    "keyFeatures": [
+      "Utilize geofencing to automatically detect when a driver arrives at a stop.",
+      "A clear, guided workflow, replacing an app where users often got lost.",
+      "The ability to undo actions and to make changes themselves.",
+      "Issue reporting, for example when a customer cannot take delivery of an order.",
+      "Richer proof of delivery: signatures and multiple photos instead of a single image.",
+      "Notifications when planners add a route or change an existing one."
+    ],
+    "outcome": "Routes with errors dropped from around 40% to roughly 10%: about 90% of routes now run without issues. The third-party app was retired four months ahead of plan, and drivers gave strong verbal feedback.",
+    "metrics": [
+      { "label": "Routes without issues", "value": "~90% (up from ~60%)" },
+      { "label": "Third-party app retired", "value": "4 months ahead of plan" }
+    ],
+    "tools": ["Figma", "React Native", "TypeScript"]
+  }
+}

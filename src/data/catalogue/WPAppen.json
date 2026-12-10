@@ -1,0 +1,22 @@
+{
+  "page": {
+    "title": "WP Appen — internal service management app for field workers",
+    "desc": "Field workers use the app to accept, confirm, conduct, and complete service requests such as home cleaning or moving services. The app supports everything from auditing information to sending invoices to customers to allow the field workers to go from a problematic to a streamlined process.",
+    "roles": ["Research", "Usability Testing", "UX & UI Design"],
+    "role": "Product Designer",
+    "type": "Mobile app",
+    "summary": "A mobile app that replaced a busy WhatsApp group for coordinating work among cleaning and moving staff.",
+    "overview": "WP Appen is a mobile app for workers in cleaning, moving and similar services. Workers mark when they are available, receive work orders, accept them directly and complete them in the app.",
+    "problem": "The company coordinated everything through one large WhatsApp group, which cost managers and coordinators a lot of time. They wanted a proper system for handling availability and orders.",
+    "myRole": "I owned research and design from start to finish, then handled QA and worked closely with the developers. I also made small styling changes in code myself.",
+    "process": "I interviewed workers and managers to understand the existing workflow in detail. Many workers were not comfortable with technology, so I designed the flow to follow their current way of working as closely as possible. I added step-by-step guides that users can switch on when they need help. To test, workers used a dummy copy of the app during their normal work.",
+    "keyFeatures": [
+      "Workers mark their availability.",
+      "Workers see and accept orders directly, so coordinators no longer message people individually.",
+      "Toggleable step-by-step guides for users who are less comfortable with technology."
+    ],
+    "outcome": "The app went live, and workers responded positively in the final stages. It was in use for too short a time to capture measurable results before it was shut down.",
+    "metrics": [],
+    "tools": ["Figma", "React Native", "Gluestack"]
+  }
+}

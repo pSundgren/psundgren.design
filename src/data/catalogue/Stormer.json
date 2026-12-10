@@ -1,0 +1,21 @@
+{
+  "page": {
+    "title": "Stormer — an AI-powered tool for aspiring designers and developers",
+    "desc": "A website that generates lifelike app concept, echoing the dynamics of authentic projects. To mirror real-world client demands and to allow aspiring designers and developers to gain practical insight of their liking.",
+    "roles": ["Development", "UI Design"],
+    "role": "Designer and Developer (personal project)",
+    "type": "Web app",
+    "summary": "A web app that generated realistic design briefs for junior designers without real clients.",
+    "overview": "Stormer was a personal project for myself and other junior designers who had little or nothing in their portfolio. The goal was to generate design briefs as close to real-life specifications as possible. Users chose whether they wanted to design for mobile, web or both, and the app produced a brief through a simple ChatGPT integration.",
+    "problem": "As a junior designer, I ran into an idea drought. I wanted something more concrete to design against than loose ideas.",
+    "myRole": "I did everything: concept, design and development. As the app was built first for myself, I did no user research or interviews.",
+    "process": "",
+    "keyFeatures": [
+      "Choose to design for mobile, web or both.",
+      "A realistic design brief generated through a ChatGPT integration."
+    ],
+    "outcome": "Stormer launched around the time ChatGPT was released, and I took it down when I could no longer afford the API costs as a student. As AI tools became more capable, a dedicated app added little over simply asking an AI assistant directly. The project taught me to build and ship an AI-powered product end to end, and also how to judge when a product has run its course.",
+    "metrics": [],
+    "tools": ["Figma", "React", "TypeScript"]
+  }
+}

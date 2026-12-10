@@ -1,0 +1,28 @@
+{
+  "page": {
+    "title": "Time logging app — efficient time logging and absence management for seamless workplace administration",
+    "desc": "With capability gaps with external products, a company decided to develop the product themselves. An app for employees to log and manage their work hours, sick leave, and vacation.",
+    "roles": [
+      "Reaserch",
+      "Usability Testing",
+      "UX & UI Design",
+      "Front-end Development"
+    ],
+    "role": "Product Designer",
+    "type": "Mobile app",
+    "summary": "A simple check-in and check-out app for office and remote workers that replaced a third-party tool.",
+    "overview": "A time and location logging app for office workers. Employees check in when they start and check out when they leave. Managers, payroll and employees can see working hours and location.",
+    "problem": "The previous third-party app had no error handling when something went wrong, such as a wrongly logged time. It had no location data for remote workers, and it did not warn users who moved away while still checked in or remind them to check in on arrival at the office.",
+    "myRole": "I owned research and design from start to finish and worked with the development team.",
+    "process": "I interviewed office workers and remote workers separately about the old app, since their needs differed. I also used the app myself to get a feel for the flow. The app is used three times a day, in the morning, at lunch and in the evening, so users' input pointed toward keeping it simple, quick and predictable. Testing involved employees running a full test day followed by an interview. Once the beta was stable I used it daily to find issues from front end to back end.",
+    "keyFeatures": [
+      "Check-in and check-out with working time and location visible to employees, managers and payroll.",
+      "Error handling for wrongly logged time.",
+      "Location data for remote workers.",
+      "Notifications when you move away while still checked in, and a reminder to check in on arrival at the office."
+    ],
+    "outcome": "Because salary cannot be wrong, the rollout ran side by side with the old app for a full month to make sure payroll had no issues. The transition was completed without problems.",
+    "metrics": [{ "label": "Parallel rollout period", "value": "1 month" }],
+    "tools": ["Figma", "React Native", "TypeScript"]
+  }
+}

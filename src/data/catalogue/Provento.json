@@ -1,0 +1,22 @@
+{
+  "page": {
+    "title": "Provento — a facility solution providers' new visual identity for a push on the market",
+    "desc": "As a facility solutions provider wants to make a push on the market they were looking for a fresh and modern look to their visual identity. The revision included an complete redesign of all visual elements of the company.",
+    "roles": ["Company Branding", "Web Design"],
+    "role": "Web Designer and Brand Designer",
+    "type": "Branding and website",
+    "summary": "A logotype, design language and website for a new company that connects customers with services across its sister companies.",
+    "overview": "Provento was a newly founded company working with cleaning, moving and construction workers. Through several sister companies it matched customers with the services they needed, and could cross-sell, for example by offering cleaning at a lower price after a move.",
+    "problem": "The founders wanted a logo, a design language and a website.",
+    "myRole": "I created the brand identity and designed the website, and handed it off to a freelance developer to build.",
+    "process": "I started by talking to the founders to understand their vision for the brand. The logotype is a \"P\" for Provento, built from interlocking rings that represent the several companies working together under one roof. I delivered a logotype and a brand guideline for the company to use. For the website handoff, I provided a Figma design with assets and an interactive prototype that defined the interactions.",
+    "keyFeatures": [
+      "Logotype: a \"P\" built from interlocking rings.",
+      "Brand guideline.",
+      "Website design with an interactive prototype, handed off to a freelance developer."
+    ],
+    "outcome": "The website launched and the company used the branding and website for as long as it operated. The company has since closed due to bankruptcy.",
+    "metrics": [],
+    "tools": ["Figma", "Adobe Illustrator"]
+  }
+}

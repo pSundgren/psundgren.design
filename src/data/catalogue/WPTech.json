@@ -1,0 +1,24 @@
+{
+  "page": {
+    "title": "WP Tech — a revisit of a tech agency's visual identity",
+    "desc": "A complete rebranding of a full—solution tech agency. The project covered setting up a visual identity for the agency, logo and graphical design, UX/UI design for a new website.",
+    "roles": ["Company Branding", "Web Design"],
+    "role": "Web Designer and Brand Designer",
+    "type": "Branding and website",
+    "summary": "A brand identity and website for a digital agency inside a larger company group.",
+    "overview": "WP Tech was a digital agency within a group of companies. It mostly built software for its sister companies, and also sold development and design services to outside clients. The website had to speak to both audiences.",
+    "problem": "The agency's owners needed a complete identity and website, starting from scratch with only their vision as a guide.",
+    "myRole": "I designed the brand and the website, and built the website together with the agency's front-end developer.",
+    "process": "I chose a direction that feels technical and professional: clean straight lines, GT Walsheim as a clear sans-serif typeface, and blue as the primary color. The owners were happy with the result.",
+    "keyFeatures": [
+      "Clean, straight-lined visual identity.",
+      "GT Walsheim typography.",
+      "Blue as the primary color for a professional feel.",
+      "Website designed and built together with the agency's front-end developer."
+    ],
+    "outcome": "The website launched and served the agency until the company closed due to bankruptcy.",
+    "metrics": [],
+    "tools": ["Figma", "Adobe Illustrator"],
+    "break": []
+  }
+}

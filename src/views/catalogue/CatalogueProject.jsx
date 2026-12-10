@@ -1,0 +1,116 @@
+import React from "react";
+
+import { ContactMe } from "../sections/ContactMe";
+import { CreativeCatalogueFragment } from "../sections/CreativeCatalogue";
+import { CatalogueHero } from "../sections/Hero";
+import { Colors, Logo, Mockups, Typography } from "../sections/Presentations";
+import { projectsById } from "../../data/projects";
+import Section from "../../components/common/Section";
+import {
+  RevealStaggeredInView,
+  RevealEqualInView,
+} from "../../components/common/Reveal";
+
+const presentationComponents = {
+  logo: Logo,
+  typography: Typography,
+  colors: Colors,
+  mockups: Mockups,
+};
+
+const CatalogueProject = ({ project }) => {
+  const { page } = project;
+  const relatedProjects = project.relatedProjectIds.map(
+    (projectId) => projectsById[projectId],
+  );
+
+  return (
+    <section id={project.id}>
+      <CatalogueHero
+        title={page.title}
+        desc={page.overview}
+        tools={page.tools}
+        roles={page.roles}
+        cover={project.cover}
+        coverAlt={project.coverAlt}
+      />
+      <Section p="py-36">
+        <div className="flex flex-col lg:space-y-14 space-y-24 justify-between align-center w-[80%] mx-auto">
+          <RevealEqualInView motionClass="flex flex-col lg:flex-row w-full mx-auto">
+            <p className="text-neutral-500 font-secondary my-2 text-2xl w-[600px] whitespace-pre-line">
+              The Problem
+            </p>
+            <p className="text-2xl text-neutral-900 whitespace-pre-line w-full">
+              {page.problem}
+            </p>
+          </RevealEqualInView>
+          <RevealEqualInView motionClass="flex flex-col lg:flex-row w-full mx-auto space-y-3">
+            <p className="text-neutral-500 font-secondary text-2xl w-[600px] my-2">
+              My Role
+            </p>
+            <p className="text-2xl text-neutral-900 whitespace-pre-line w-full">
+              {page.myRole}
+            </p>
+          </RevealEqualInView>
+          <RevealEqualInView motionClass="flex flex-col lg:flex-row w-full mx-auto space-y-3">
+            <p className="text-neutral-500 font-secondary text-2xl w-[600px] my-2">
+              The Process
+            </p>
+            <p className="text-2xl text-neutral-900 whitespace-pre-line w-full">
+              {page.process}
+            </p>
+          </RevealEqualInView>
+        </div>
+      </Section>
+
+      <Section p="py-36">
+        <div className="flex flex-col lg:flex-row lg:space-y-0 space-y-14 justify-between align-center">
+          <div className="w-full text-center mx-auto space-y-3">
+            <p className="text-neutral-500 text-lg pb-14 font-secondary">
+              Key Features
+            </p>
+            <RevealStaggeredInView
+              stagger={0.3}
+              motionClass="flex lg:flex-row gap-12 flex-wrap justify-center align-start"
+            >
+              {page.keyFeatures.map((feature, index) => (
+                <div
+                  key={index}
+                  className="flex text-start p-6 justify-center align-center bg-[#FFFF99] rounded-lg w-[300px] min-h-[300px] shadow-lg"
+                >
+                  <p className="text-2xl text-neutral-900 whitespace-pre-line">
+                    {feature}
+                  </p>
+                </div>
+              ))}
+            </RevealStaggeredInView>
+          </div>
+        </div>
+      </Section>
+      <Section p="py-36">
+        <div className="flex flex-col lg:flex-row lg:space-y-0 space-y-14 justify-between align-center">
+          <div className="w-full max-w-[800px] text-center mx-auto space-y-3">
+            <p className="text-neutral-500 font-secondary text-lg">
+              Outcome & Metrics
+            </p>
+            <p className="text-2xl text-neutral-900 whitespace-pre-line">
+              {page.outcome}
+            </p>
+          </div>
+        </div>
+      </Section>
+      <div className="pt-36" />
+      {project.presentationSections.map((section) => {
+        const Presentation = presentationComponents[section];
+        return <Presentation key={section} type={project.id} />;
+      })}
+      {project.ending === "contact" ? (
+        <ContactMe />
+      ) : (
+        <CreativeCatalogueFragment projectList={relatedProjects} />
+      )}
+    </section>
+  );
+};
+
+export default CatalogueProject;
