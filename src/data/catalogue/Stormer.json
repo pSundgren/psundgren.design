@@ -2,53 +2,20 @@
   "page": {
     "title": "Stormer — an AI-powered tool for aspiring designers and developers",
     "desc": "A website that generates lifelike app concept, echoing the dynamics of authentic projects. To mirror real-world client demands and to allow aspiring designers and developers to gain practical insight of their liking.",
-    "overview": "After an assignment as UX/UI Designer of a company I found myself out looking for a new job. During my assignment I’d been working on this company’s website and app design. As I was looking for new jobs I realised that the market was tough so say the least and I needed to expand my own design portfolio in order to make myself an attractive designer for open positions.\n\nHowever, the project was taken down as there was no funding for the ChatGPT API-token.",
     "roles": ["Development", "UI Design"],
-    "research": [
-      {
-        "title": "User interviews was done to collect data on positive, and negative, experiences with the previous app",
-        "desc": "Interview was made with both employees and managers to investigate both user types."
-      },
-      {
-        "title": "Usability testing was made with users to gain insights on how users navigate the previous app",
-        "desc": "Users were asked to perform tasks while talking out loud on their thought process."
-      }
+    "role": "Designer and Developer (personal project)",
+    "type": "Web app",
+    "summary": "A web app that generated realistic design briefs for junior designers without real clients.",
+    "overview": "Stormer was a personal project for myself and other junior designers who had little or nothing in their portfolio. The goal was to generate design briefs as close to real-life specifications as possible. Users chose whether they wanted to design for mobile, web or both, and the app produced a brief through a simple ChatGPT integration.",
+    "problem": "As a junior designer, I ran into an idea drought. I wanted something more concrete to design against than loose ideas.",
+    "myRole": "I did everything: concept, design and development. As the app was built first for myself, I did no user research or interviews.",
+    "process": "",
+    "keyFeatures": [
+      "Choose to design for mobile, web or both.",
+      "A realistic design brief generated through a ChatGPT integration."
     ],
-    "findings": [
-      {
-        "title": "The previous app did not have any way for users to correct their mistakes",
-        "desc": "This caused a lot of manual work for managers and employees."
-      },
-      {
-        "title": "The previous app did not have a way to report absence or sick leave for employees",
-        "desc": "This made total working time for employees out of sync whenever they were absent or sick."
-      },
-      {
-        "title": "Low visibility of active / inactive employees for managers",
-        "desc": "With remote work becoming more common, managers wanted more overview of their employees' activity and place of work."
-      },
-      {
-        "title": "Unintuitive navigation for employees",
-        "desc": "The previous app had a lot of navigation options, which made it difficult for employees to find what they were looking for."
-      }
-    ],
-    "result": [
-      {
-        "title": "Allowing users to report absence or sick leave",
-        "desc": ""
-      },
-      {
-        "title": "Adding error handling for users when they make mistakes",
-        "desc": ""
-      },
-      {
-        "title": "Keep navigation simple, no unnecessary navbar",
-        "desc": ""
-      },
-      {
-        "title": "Add interface for managers to see employees' status",
-        "desc": ""
-      }
-    ]
+    "outcome": "Stormer launched around the time ChatGPT was released, and I took it down when I could no longer afford the API costs as a student. As AI tools became more capable, a dedicated app added little over simply asking an AI assistant directly. The project taught me to build and ship an AI-powered product end to end, and also how to judge when a product has run its course.",
+    "metrics": [],
+    "tools": ["Figma", "React", "TypeScript"]
   }
 }

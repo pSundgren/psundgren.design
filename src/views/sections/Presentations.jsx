@@ -99,16 +99,14 @@ export const Colors = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6">
-            <h1 className="font-secondary text-center text-neutral-500">
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
               Colors
             </h1>
             <div className="flex flex-row gap-x-6 items-center justify-between">
-              {PROVENTO.map((color, index) => (
+              {PROVENTO.map((color) => (
                 <div
                   key={color.name}
-                  className={`${color.bg} ${
-                    index % 2 === 0 ? "rotate-1" : "-rotate-1"
-                  } h-48 w-full flex items-end p-3 rounded-xl shadow`}
+                  className={`${color.bg} h-48 w-full flex items-end p-3 rounded-xl shadow`}
                 >
                   <p
                     className={`${color.text} text-neutral-50 opacity-70 text-sm`}
@@ -125,16 +123,14 @@ export const Colors = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6">
-            <h1 className="font-secondary text-center text-neutral-500">
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
               Colors
             </h1>
             <div className="flex flex-row gap-x-6 items-center justify-between">
-              {WP_TECH.map((color, index) => (
+              {WP_TECH.map((color) => (
                 <div
                   key={color.name}
-                  className={`${color.bg} ${
-                    index % 2 === 0 ? "rotate-1" : "-rotate-1"
-                  } h-48 w-full flex items-end p-3 rounded-xl shadow`}
+                  className={`${color.bg} h-48 w-full flex items-end p-3 rounded-xl shadow`}
                 >
                   <p
                     className={`${color.text} text-neutral-50 opacity-70 text-sm`}
@@ -151,16 +147,14 @@ export const Colors = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6">
-            <h1 className="font-secondary text-center text-neutral-500">
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
               Colors
             </h1>
             <div className="flex flex-row gap-x-6 items-center justify-between">
-              {WP_APP.map((color, index) => (
+              {WP_APP.map((color) => (
                 <div
                   key={color.name}
-                  className={`${color.bg} ${
-                    index % 2 === 0 ? "rotate-1" : "-rotate-1"
-                  } h-48 w-full flex items-end p-3 rounded-xl shadow`}
+                  className={`${color.bg} h-48 w-full flex items-end p-3 rounded-xl shadow`}
                 >
                   <p
                     className={`${color.text} text-neutral-50 opacity-70 text-sm`}
@@ -177,16 +171,14 @@ export const Colors = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6">
-            <h1 className="font-secondary text-center text-neutral-500">
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
               Colors
             </h1>
             <div className="flex flex-row gap-x-6 items-center justify-between">
-              {TIME_LOG.map((color, index) => (
+              {TIME_LOG.map((color) => (
                 <div
                   key={color.name}
-                  className={`${color.bg} ${
-                    index % 2 === 0 ? "rotate-1" : "-rotate-1"
-                  } h-48 w-full flex items-end p-3 rounded-xl shadow`}
+                  className={`${color.bg} h-48 w-full flex items-end p-3 rounded-xl shadow`}
                 >
                   <p
                     className={`${color.text} text-neutral-50 opacity-70 text-sm`}
@@ -203,16 +195,14 @@ export const Colors = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6">
-            <h1 className="font-secondary text-center text-neutral-500">
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
               Colors
             </h1>
             <div className="flex flex-row gap-x-6 items-center justify-between">
-              {TWICEME.map((color, index) => (
+              {TWICEME.map((color) => (
                 <div
                   key={color.name}
-                  className={`${color.bg} ${
-                    index % 2 === 0 ? "rotate-1" : "-rotate-1"
-                  } h-48 w-full flex items-end p-3 rounded-xl shadow`}
+                  className={`${color.bg} h-48 w-full flex items-end p-3 rounded-xl shadow`}
                 >
                   <p
                     className={`${color.text} text-neutral-50 opacity-70 text-sm`}
@@ -229,16 +219,14 @@ export const Colors = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6">
-            <h1 className="font-secondary text-center text-neutral-500">
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
               Colors
             </h1>
             <div className="flex flex-row gap-x-6 items-center justify-between">
-              {STORMER.map((color, index) => (
+              {STORMER.map((color) => (
                 <div
                   key={color.name}
-                  className={`${color.bg} ${
-                    index % 2 === 0 ? "rotate-1" : "-rotate-1"
-                  } h-48 w-full flex items-end p-3 rounded-xl shadow`}
+                  className={`${color.bg} h-48 w-full flex items-end p-3 rounded-xl shadow`}
                 >
                   <p
                     className={`${color.text} text-neutral-50 opacity-70 text-sm`}
@@ -262,7 +250,9 @@ export const Logo = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6 flex flex-col gap-x-6 items-center">
-            <h1 className="font-secondary text-neutral-500">Logotype</h1>
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
+              Logotype
+            </h1>
             <RevealEqualInView motionClass="flex justify-center">
               <ProventoLogo />
             </RevealEqualInView>
@@ -273,7 +263,9 @@ export const Logo = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6 flex flex-col gap-x-6 items-center">
-            <h1 className="font-secondary text-neutral-500">Logotype</h1>
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
+              Logotype
+            </h1>
             <RevealEqualInView motionClass="flex justify-center">
               <WPTechLogo />
             </RevealEqualInView>
@@ -284,7 +276,9 @@ export const Logo = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6">
-            <h1 className="text-sm text-neutral-500">Logotype</h1>
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
+              Logotype
+            </h1>
             <RevealEqualInView>
               <TwicemeLogo />
             </RevealEqualInView>
@@ -302,7 +296,9 @@ export const Typography = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6 flex flex-col gap-x-6 items-center">
-            <h1 className="font-secondary text-neutral-500">Typography</h1>
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
+              Typography
+            </h1>
             <RevealEqualInView motionClass="space-y-0 flex flex-row gap-x-6 justify-center items-center">
               <p className="text-3xl text-neutral-700 font-dm-sans font-medium">
                 Typeface — DM Sans
@@ -318,7 +314,9 @@ export const Typography = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6 flex flex-col gap-x-6 items-center">
-            <h1 className="font-secondary text-neutral-500">Typography</h1>
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
+              Typography
+            </h1>
             <RevealEqualInView motionClass="space-y-0 flex flex-row gap-x-6 justify-center items-center">
               <p className="text-3xl text-neutral-700">
                 Typeface — GT Walsheim
@@ -334,7 +332,9 @@ export const Typography = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6 flex flex-col gap-x-6 items-center">
-            <h1 className="font-secondary text-neutral-500">Typography</h1>
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
+              Typography
+            </h1>
             <RevealEqualInView motionClass="space-y-0 flex flex-row gap-x-6 justify-center items-center">
               <p className="text-3xl font-sf-pro-regular text-neutral-700">
                 Typeface — SF Pro
@@ -350,7 +350,9 @@ export const Typography = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6 flex flex-col gap-x-6 items-center">
-            <h1 className="font-secondary text-neutral-500">Typography</h1>
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
+              Typography
+            </h1>
             <RevealEqualInView motionClass="space-y-0 flex flex-row gap-x-6 justify-center items-center">
               <p className="text-3xl font-inter text-neutral-700">
                 Typeface — Inter
@@ -382,7 +384,9 @@ export const Typography = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6 flex flex-col gap-x-6 items-center">
-            <h1 className="font-secondary text-neutral-500">Typography</h1>
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
+              Typography
+            </h1>
             <RevealEqualInView motionClass="space-y-0 flex flex-row gap-x-6 justify-center items-center">
               <p className="text-3xl font-sf-pro-regular text-neutral-700">
                 Typeface — SF Pro
@@ -403,7 +407,9 @@ export const Role = ({ role }) => {
   return (
     <Section p="pb-36">
       <div className="space-y-6">
-        <h1 className="text-sm text-neutral-500">Role</h1>
+        <h1 className="font-secondary text-lg text-center text-neutral-500">
+          Role
+        </h1>
         <p className="text-3xl text-neutral-700">{role}</p>
       </div>
     </Section>
@@ -415,7 +421,7 @@ export const Mockups = ({ type }) => {
     case "alrik-drive":
       return (
         <Section p="pb-36">
-          <h1 className="text-neutral-500 font-secondary mb-6 text-center">
+          <h1 className="font-secondary text-lg text-center text-neutral-500 mb-6">
             Mockups
           </h1>
           <div className="space-y-8">
@@ -448,33 +454,33 @@ export const Mockups = ({ type }) => {
     case "alrik-cockpit":
       return (
         <Section p="pb-36">
-          <h1 className="text-neutral-500 font-secondary mb-6 text-center">
+          <h1 className="font-secondary text-lg text-center text-neutral-500 mb-6">
             Mockups
           </h1>
           <div className="space-y-8">
             <RevealStaggeredInView motionClass="flex flex-col justify-center items-center gap-y-6">
-              <div className="inline-block overflow-hidden rounded-xl shadow rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={alrik_mockup_1}
                   alt="Alrik Cockpit Mockup"
                   className="scale-125 lg:scale-100 transition-all duration-500 ease-out"
                 />
               </div>
-              <div className="inline-block overflow-hidden rounded-xl shadow -rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={alrik_mockup_2}
                   alt="Alrik Cockpit Mockup"
                   className="scale-125 lg:scale-100 transition-all duration-500 ease-out"
                 />
               </div>
-              <div className="inline-block overflow-hidden rounded-xl shadow rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={alrik_mockup_3}
                   alt="Alrik Cockpit Mockup"
                   className="scale-125 lg:scale-100 transition-all duration-500 ease-out"
                 />
               </div>
-              <div className="inline-block overflow-hidden rounded-xl shadow -rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={alrik_mockup_4}
                   alt="Alrik Cockpit Mockup"
@@ -488,33 +494,33 @@ export const Mockups = ({ type }) => {
     case "provento":
       return (
         <Section p="pb-36">
-          <h1 className="text-neutral-500 font-secondary mb-6 text-center">
+          <h1 className="font-secondary text-lg text-center text-neutral-500 mb-6">
             Mockups
           </h1>
           <div className="space-y-8">
             <RevealStaggeredInView motionClass="flex flex-col justify-center items-center gap-y-6">
-              <div className="inline-block overflow-hidden rounded-xl shadow rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={provento_mockup_1}
                   alt="Provento Mockup"
                   className="scale-125 lg:scale-100 transition-all duration-500 ease-out"
                 />
               </div>
-              <div className="inline-block overflow-hidden rounded-xl shadow -rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={provento_mockup_2}
                   alt="Provento Mockup"
                   className="scale-150 lg:scale-100 transition-all duration-500 ease-out"
                 />
               </div>
-              <div className="inline-block overflow-hidden rounded-xl shadow rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={provento_mockup_3}
                   alt="Provento Mockup"
                   className="scale-150 lg:scale-100 transition-all duration-500 ease-out"
                 />
               </div>
-              <div className="inline-block overflow-hidden rounded-xl shadow -rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={provento_mockup_4}
                   alt="Provento Mockup"
@@ -528,19 +534,19 @@ export const Mockups = ({ type }) => {
     case "wp_tech":
       return (
         <Section p="pb-36">
-          <h1 className="text-neutral-500 font-secondary mb-6 text-center">
+          <h1 className="font-secondary text-lg text-center text-neutral-500 mb-6">
             Mockups
           </h1>
           <div className="space-y-0">
             <RevealStaggeredInView motionClass="flex flex-col justify-center items-center gap-y-6">
-              <div className="inline-block overflow-hidden rounded-xl shadow rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={wp_tech_mockup_2}
                   alt="WP Appen Mockup"
                   className="scale-150 lg:scale-100 transition-all duration-500 ease-out"
                 />
               </div>
-              <div className="inline-block overflow-hidden rounded-xl shadow -rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow ">
                 <img
                   src={wp_tech_mockup_1}
                   alt="WP Appen Mockup"
@@ -554,12 +560,12 @@ export const Mockups = ({ type }) => {
     case "wp_appen":
       return (
         <Section p="pb-36">
-          <h1 className="text-neutral-500 font-secondary mb-6 text-center">
+          <h1 className="font-secondary text-lg text-center text-neutral-500 mb-6">
             Mockups
           </h1>
           <div className="space-y-36">
             <RevealEqualInView>
-              <div className="inline-block overflow-hidden rounded-xl shadow rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={wp_appen_mockup}
                   alt="WP Appen Mockup"
@@ -573,7 +579,7 @@ export const Mockups = ({ type }) => {
               <img src={phone_three} alt="Mockup" className="w-[300px]" />
             </RevealStaggeredInView>
             <RevealEqualInView>
-              <div className="inline-block overflow-hidden rounded-xl shadow -rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow ">
                 <img
                   src={wp_appen_mockup_2}
                   alt="WP Appen Mockup"
@@ -587,19 +593,19 @@ export const Mockups = ({ type }) => {
     case "time_log":
       return (
         <Section p="pb-36">
-          <h1 className="text-neutral-500 font-secondary mb-6 text-center">
+          <h1 className="font-secondary text-lg text-center text-neutral-500 mb-6">
             Mockups
           </h1>
           <div className="space-y-8">
             <RevealStaggeredInView motionClass="flex flex-col justify-center items-center gap-y-6">
-              <div className="inline-block overflow-hidden rounded-xl shadow rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={time_log_mockup_1}
                   alt="WP Appen Mockup"
                   className="scale-150 lg:scale-100 transition-all duration-500 ease-out"
                 />
               </div>
-              <div className="inline-block overflow-hidden rounded-xl shadow -rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow ">
                 <img
                   src={time_log_mockup_2}
                   alt="WP Appen Mockup"
@@ -614,7 +620,9 @@ export const Mockups = ({ type }) => {
       return (
         <Section bg="" p="pb-36">
           <div className="space-y-6">
-            <h1 className="text-neutral-500 text-sm">Mockups</h1>
+            <h1 className="font-secondary text-lg text-center text-neutral-500 mb-6">
+              Mockups
+            </h1>
             <RevealEqualInView>
               {/*TODO: Replace this */}
               <div className="flex flex-row justify-between">
@@ -628,11 +636,11 @@ export const Mockups = ({ type }) => {
       return (
         <Section bg="" p="pb-36">
           <div className="space-y-6">
-            <h1 className="text-neutral-500 font-secondary mb-6 text-center">
+            <h1 className="font-secondary text-lg text-center text-neutral-500 mb-6">
               Mockups
             </h1>
             <RevealEqualInView>
-              <div className="inline-block overflow-hidden rounded-xl shadow rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={stormer_mockup}
                   alt="WP Appen Mockup"
@@ -668,7 +676,9 @@ export const Animations = ({ type }) => {
       return (
         <Section p="pb-36">
           <div className="space-y-6">
-            <h1 className="text-sm text-neutral-500">Animation</h1>
+            <h1 className="font-secondary text-lg text-center text-neutral-500">
+              Animation
+            </h1>
             <div className="w-full h-[700px] lg:h-[800px] bg-gradient-to-br from-[#2F5362] to-[#5EA6C5] flex justify-center items-center">
               <motion.svg
                 ref={ref}
@@ -677,7 +687,7 @@ export const Animations = ({ type }) => {
                 className="stroke-white stroke-2 opacity-40 max-w-[756px] max-h-[568px] py-36 lg:py-14"
               >
                 <motion.path
-                  d="M249.502 566.985C301.626 530.266 318.035 459.14 285.545 402.836L53.6462 0.965332C1.52228 37.6849 -14.8862 108.81 17.604 165.115L249.502 566.985Z"
+                  d="M249.502 566.985C301.626 530.266 318.035 459.14 285.545 402.836L53.6462 0.965332C1.52228 37.68494.8862 108.81 17.604 165.115L249.502 566.985Z"
                   variants={logo}
                   initial={{
                     pathLength: 0,

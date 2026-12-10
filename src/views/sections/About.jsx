@@ -19,14 +19,7 @@ const About = () => {
       <RevealStaggeredInView
         motionClass={"text-3xl space-y-4 max-w-[900px] mx-auto text-center"}
       >
-        <h2 className="font-secondary text-base text-gray-500">About me</h2>
-        {/*<p className="text-2xl text-neutral-900">
-          At the core of my passion is <span>design</span> — for web, mobile, or
-          desktop platforms, as I also have a liking to developing engaging and
-          pretty UI's through front-end development. A good final product
-          derives from a good cooperation between design and development. Each
-          design should come with its own unique solution and fresh idea.
-        </p>*/}
+        <h2 className="font-secondary text-lg text-gray-500">About me</h2>
         <p className="text-2xl text-neutral-900">
           Dependable and ownership-driven designer with a proven track record of
           designing data driven projects, end-to-end ownership, and strong

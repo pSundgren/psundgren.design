@@ -15,6 +15,7 @@
     "myRole": "Same scope as Cockpit. I owned research, design, testing and polished handoff, and took part in development of the React Native app.",
     "process": "I interviewed drivers and ran workshops with the sales team, who worked closely with drivers and had deep user insight. I also drove several test routes myself to experience the old workflow first-hand. The rollout was careful and staged: extensive internal testing, a handful of beta testers, then a part-by-part rollout. For one month we ran both apps side by side so errors could be handled safely.",
     "keyFeatures": [
+      "Utilize geofencing to automatically detect when a driver arrives at a stop.",
       "A clear, guided workflow, replacing an app where users often got lost.",
       "The ability to undo actions and to make changes themselves.",
       "Issue reporting, for example when a customer cannot take delivery of an order.",
@@ -26,52 +27,6 @@
       { "label": "Routes without issues", "value": "~90% (up from ~60%)" },
       { "label": "Third-party app retired", "value": "4 months ahead of plan" }
     ],
-    "tools": ["Figma", "React Native", "TypeScript"],
-    "research": [
-      {
-        "title": "Driver got to show how they use the app in their day-to-day",
-        "desc": "I took an afternoon to join a driver for their delivery route, which not only gave me insights on how the previous app worked but also got to a relaxed and casual conversation on a users perspective."
-      },
-      {
-        "title": "Did a delivery route myself",
-        "desc": "Tried using the previous app first hand in a short, mock—delivery route. I was able to get a feel for the app."
-      },
-      {
-        "title": "Usability testing with drivers at each iteration of the design phase",
-        "desc": "Many drivers were excited to try out the new app, meaning that many drivers were keen to participate in the usability testing."
-      }
-    ],
-    "findings": [
-      {
-        "title": "Drivers are reluctant to change and especially to use technology",
-        "desc": "If the drivers doesn't like the product, they're just not gonna use it. Despite it being a mandatory requirement from their superiors."
-      },
-      {
-        "title": "Drivers should not be forced to use the app at every stop",
-        "desc": "Having drivers to use the once they arrive and departure collects good data, but it's a nuisance for the drivers as they constantly have to pull out their phone."
-      },
-      {
-        "title": "Missing undo action",
-        "desc": "We're only human and mistakes happen. And when doing construction deliveries it's cruital for the organisation that data is correct. So when an error occurs, the drivers need to have an undo action."
-      },
-      {
-        "title": "Drivers should not be locked out of the app",
-        "desc": "In the previous app, when a delivery route was started, the drivers were locked to that route only. This meant that the drivers STILL had to use external communication to get an understanding of upcoming routes, stops, whatever."
-      }
-    ],
-    "result": [
-      {
-        "title": "Made the primary workflow of the app color coded",
-        "desc": "For drivers to complete their tours and days, just follow the green button whenever they need to do something. This way the flow of the app is clear and easy to follow."
-      },
-      {
-        "title": "Automate events in the app, the app is a tool for the drivers and not a necessity",
-        "desc": "When a driver is arriving at a stop, the app will automatically sense this based on geofencing. This way the drivers don't have to constantly pull out their phone just to click one button."
-      },
-      {
-        "title": "Include ways for drivers to report issues and change their tour themselves",
-        "desc": "Sometimes deliveries are unable to go as planned, and the drivers need a way to report this and also change their tour without having to contact their company planners."
-      }
-    ]
+    "tools": ["Figma", "React Native", "TypeScript"]
   }
 }

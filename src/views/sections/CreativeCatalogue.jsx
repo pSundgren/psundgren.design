@@ -13,7 +13,7 @@ export const CreativeCatalogue = () => {
     <Section p="pt-0 pb-48">
       <div className="flex flex-col gap-14">
         <RevealStaggeredInView motionClass="space-y-6">
-          <h1 className="font-secondary text-gray-500">My works</h1>
+          <h1 className="font-secondary text-lg text-gray-500">My works</h1>
           <h2 className="text-3xl text-gray-700">
             Take part of my{" "}
             <span className="font-secondary italic">creative catalogue</span>
@@ -36,7 +36,9 @@ export const CreativeCatalogueFragment = ({ projectList }) => {
     <Section p="pt-0 pb-48">
       <div className="flex flex-col gap-14">
         <RevealStaggeredInView motionClass="space-y-6">
-          <h1 className="font-secondary text-gray-500">Want to see more?</h1>
+          <h1 className="font-secondary text-lg text-gray-500">
+            Want to see more?
+          </h1>
           <h2 className="text-3xl text-gray-700">
             Check out some of my{" "}
             <span className="font-secondary italic">other work</span>
@@ -65,9 +67,7 @@ const ProjectCard = ({ project, index }) => {
             }`}
           >
             <div
-              className={`relative overflow-hidden shadow-md transition-all duration-500 ease-out rounded-xl ${
-                index % 2 === 0 ? "rotate-1" : "-rotate-1"
-              } group-hover:rotate-0`}
+              className={`relative overflow-hidden shadow-md transition-all duration-500 ease-out rounded-xl group-hover:rotate-0`}
             >
               <img
                 src={project.cover}

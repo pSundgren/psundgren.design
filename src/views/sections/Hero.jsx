@@ -24,7 +24,9 @@ export const Hero = () => {
     <Section id="hero" p="pt-[196px] pb-36">
       <div className="flex flex-row justify-center w-fill my-[120px]">
         <div className="flex flex-col items-center justify-center">
-          <p className="text-neutral-500 font-secondary">Hello there,</p>
+          <p className="text-neutral-500 text-lg font-secondary">
+            Hello there,
+          </p>
           <div className="flex flex-row items-center justify-center text-neutral-900 text-xl md:text-3xl lg:text-4xl">
             {"I'm a "}
             <AnimatePresence mode="wait">
@@ -70,6 +72,26 @@ export const CatalogueHero = ({
     ...(roles.length > 0 && tools.length > 0 ? ["|"] : []),
     ...tools,
   ];
+  const getImages = {
+    Figma:
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg",
+    React:
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+    "Adobe Illustrator":
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg",
+    TypeScript:
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+    "Next.js":
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
+    TailwindCSS:
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg",
+    "Motion.dev":
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/framer/framer-original.svg",
+    "React Native":
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+    Gluestack:
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gluestack/gluestack-original.svg",
+  };
   return (
     <Section p="pt-[196px] pb-36">
       <RevealStaggeredInView motionClass="flex flex-col text-center w-full items-center justify-center space-y-6">
@@ -99,6 +121,15 @@ export const CatalogueHero = ({
               key={`item-${index}`}
               className="bg-neutral-100 text-neutral-500 px-4 py-2 rounded-lg text-xs whitespace-nowrap"
             >
+              {getImages[item] && (
+                <span>
+                  <img
+                    src={getImages[item]}
+                    alt={item}
+                    className="w-4 h-4 inline-block mr-2"
+                  />
+                </span>
+              )}
               {item}
             </p>
           ),

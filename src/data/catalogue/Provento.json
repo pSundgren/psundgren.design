@@ -2,59 +2,21 @@
   "page": {
     "title": "Provento — a facility solution providers' new visual identity for a push on the market",
     "desc": "As a facility solutions provider wants to make a push on the market they were looking for a fresh and modern look to their visual identity. The revision included an complete redesign of all visual elements of the company.",
-    "overview": "Provento works as a facility solution provider. Meaning, their work consist of creating custom solutions for customers who require facility services. As they aimed for a break on the marked they found themselves in need of a visual revision.",
-
-    "roles": [
-      "Reaserch",
-      "Usability Testing",
-      "UX & UI Design",
-      "Front-end Development"
+    "roles": ["Company Branding", "Web Design"],
+    "role": "Web Designer and Brand Designer",
+    "type": "Branding and website",
+    "summary": "A logotype, design language and website for a new company that connects customers with services across its sister companies.",
+    "overview": "Provento was a newly founded company working with cleaning, moving and construction workers. Through several sister companies it matched customers with the services they needed, and could cross-sell, for example by offering cleaning at a lower price after a move.",
+    "problem": "The founders wanted a logo, a design language and a website.",
+    "myRole": "I created the brand identity and designed the website, and handed it off to a freelance developer to build.",
+    "process": "I started by talking to the founders to understand their vision for the brand. The logotype is a \"P\" for Provento, built from interlocking rings that represent the several companies working together under one roof. I delivered a logotype and a brand guideline for the company to use. For the website handoff, I provided a Figma design with assets and an interactive prototype that defined the interactions.",
+    "keyFeatures": [
+      "Logotype: a \"P\" built from interlocking rings.",
+      "Brand guideline.",
+      "Website design with an interactive prototype, handed off to a freelance developer."
     ],
-    "research": [
-      {
-        "title": "User interviews was done to collect data on positive, and negative, experiences with the previous app",
-        "desc": "Interview was made with both employees and managers to investigate both user types."
-      },
-      {
-        "title": "Usability testing was made with users to gain insights on how users navigate the previous app",
-        "desc": "Users were asked to perform tasks while talking out loud on their thought process."
-      }
-    ],
-    "findings": [
-      {
-        "title": "The previous app did not have any way for users to correct their mistakes",
-        "desc": "This caused a lot of manual work for managers and employees."
-      },
-      {
-        "title": "The previous app did not have a way to report absence or sick leave for employees",
-        "desc": "This made total working time for employees out of sync whenever they were absent or sick."
-      },
-      {
-        "title": "Low visibility of active / inactive employees for managers",
-        "desc": "With remote work becoming more common, managers wanted more overview of their employees' activity and place of work."
-      },
-      {
-        "title": "Unintuitive navigation for employees",
-        "desc": "The previous app had a lot of navigation options, which made it difficult for employees to find what they were looking for."
-      }
-    ],
-    "result": [
-      {
-        "title": "Allowing users to report absence or sick leave",
-        "desc": ""
-      },
-      {
-        "title": "Adding error handling for users when they make mistakes",
-        "desc": ""
-      },
-      {
-        "title": "Keep navigation simple, no unnecessary navbar",
-        "desc": ""
-      },
-      {
-        "title": "Add interface for managers to see employees' status",
-        "desc": ""
-      }
-    ]
+    "outcome": "The website launched and the company used the branding and website for as long as it operated. The company has since closed due to bankruptcy.",
+    "metrics": [],
+    "tools": ["Figma", "Adobe Illustrator"]
   }
 }
