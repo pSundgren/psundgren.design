@@ -420,21 +420,21 @@ export const Mockups = ({ type }) => {
           </h1>
           <div className="space-y-8">
             <RevealStaggeredInView motionClass="flex flex-col justify-center items-center gap-y-6">
-              <div className="inline-block overflow-hidden rounded-xl shadow rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={alrik_drive_mockup_1}
                   alt="Alrik Drive Mockup"
                   className="scale-125 lg:scale-100 transition-all duration-500 ease-out"
                 />
               </div>
-              <div className="inline-block overflow-hidden rounded-xl shadow -rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={alrik_drive_mockup_2}
                   alt="Alrik Cockpit Mockup"
                   className="lg:scale-100 transition-all duration-500 ease-out"
                 />
               </div>
-              <div className="inline-block overflow-hidden rounded-xl shadow rotate-1">
+              <div className="inline-block overflow-hidden rounded-xl shadow">
                 <img
                   src={alrik_drive_mockup_3}
                   alt="Alrik Cockpit Mockup"

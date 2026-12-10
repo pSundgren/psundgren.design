@@ -45,11 +45,7 @@ export const CreativeCatalogueFragment = ({ projectList }) => {
         {projectList && (
           <ul className="grid grid-cols-1 lg:grid-cols-2 gap-x-28 gap-y-14">
             {projectList.map((project, index) => (
-              <ProjectCard
-                key={project.id}
-                project={project}
-                index={index}
-              />
+              <ProjectCard key={project.id} project={project} index={index} />
             ))}
           </ul>
         )}
@@ -79,7 +75,7 @@ const ProjectCard = ({ project, index }) => {
                 className="aspect-auto object-cover object-left-top transition-all duration-500 ease-out lg:group-hover:scale-105"
               />
               {project.role && (
-                <span className="absolute rounded-md bottom-4 left-4 py-2.5 px-2 text-xs bg-neutral-700/20 text-neutral-50">
+                <span className="absolute rounded-md bottom-4 left-4 py-2.5 px-2 text-xs bg-neutral-700/30 text-neutral-50 font-primary backdrop-blur-sm">
                   {project.role}
                 </span>
               )}

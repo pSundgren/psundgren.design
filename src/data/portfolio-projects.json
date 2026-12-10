@@ -1,0 +1,148 @@
+{
+  "projects": [
+    {
+      "id": "alrik-cockpit",
+      "title": "Alrik Cockpit",
+      "role": "Design Engineer",
+      "type": "SaaS web app",
+      "summary": "A new planning interface that made a construction logistics platform work for companies with large fleets and high order volumes.",
+      "overview": "Alrik is a web-based SaaS product for construction logistics. Cockpit is the redesigned interface for the planners who coordinate deliveries. It brings every order, driver and route into one view and uses AI to guide planners toward the best delivery option.",
+      "problem": "The existing product did not sell to, or work for, companies with larger fleets and order volumes. Planning at that scale needed better overview, better filtering and a smarter way to choose between delivery methods.",
+      "myRole": "I was the sole designer and owned the full design process: research, ideation, testing and polished, development-ready designs. When development started, I joined it alongside one other front-end developer. I worked closely with sales, who had strong insight into users, as well as back-end and front-end developers and product managers.",
+      "process": "I gathered input through interviews with planners and usability tests, and drew on the sales team's knowledge of customer needs. Once designs were ready, I rolled out betas to the users who needed the new interface most. Follow-up interviews and close dialogue with them shaped the final product.",
+      "keyFeatures": [
+        "A clear overview of all orders, with filtering that makes planning easier.",
+        "A map showing unplanned orders, drivers and routes.",
+        "Live driver statuses and progress along each route.",
+        "One planning workflow that gathers every delivery method in one place, with AI guidance on the best choice."
+      ],
+      "outcome": "The new interface helped secure deals with very large customers and received overwhelmingly positive feedback. Planners using it saw a 30% cost reduction, thanks to better planning.",
+      "metrics": [
+        { "label": "Cost reduction for planners", "value": "30%" }
+      ],
+      "tools": ["Figma", "React", "TypeScript"]
+    },
+    {
+      "id": "alrik-drive",
+      "title": "Alrik Drive",
+      "role": "Design Engineer",
+      "type": "Mobile app",
+      "summary": "A custom mobile app that gives drivers their routes from Alrik Cockpit and replaced a third-party app.",
+      "overview": "Alrik Drive is the driver-facing companion to Cockpit. Drivers see their previous, current and upcoming delivery routes, complete deliveries, and report problems from the field.",
+      "problem": "The company relied on a third-party app that was frequently down, leaving drivers unable to reach customers. It also lacked features drivers needed, and the company had no control over errors or development. A fully custom app would give complete ownership and let us build around what drivers actually asked for.",
+      "myRole": "Same scope as Cockpit. I owned research, design, testing and polished handoff, and took part in development of the React Native app.",
+      "process": "I interviewed drivers and ran workshops with the sales team, who worked closely with drivers and had deep user insight. I also drove several test routes myself to experience the old workflow first-hand. The rollout was careful and staged: extensive internal testing, a handful of beta testers, then a part-by-part rollout. For one month we ran both apps side by side so errors could be handled safely.",
+      "keyFeatures": [
+        "A clear, guided workflow, replacing an app where users often got lost.",
+        "The ability to undo actions and to make changes themselves.",
+        "Issue reporting, for example when a customer cannot take delivery of an order.",
+        "Richer proof of delivery: signatures and multiple photos instead of a single image.",
+        "Notifications when planners add a route or change an existing one."
+      ],
+      "outcome": "Routes with errors dropped from around 40% to roughly 10%: about 90% of routes now run without issues. The third-party app was retired four months ahead of plan, and drivers gave strong verbal feedback.",
+      "metrics": [
+        { "label": "Routes without issues", "value": "~90% (up from ~60%)" },
+        { "label": "Third-party app retired", "value": "4 months ahead of plan" }
+      ],
+      "tools": ["Figma", "React Native", "TypeScript"]
+    },
+    {
+      "id": "wp-appen",
+      "title": "WP Appen",
+      "role": "Product Designer",
+      "type": "Mobile app",
+      "summary": "A mobile app that replaced a busy WhatsApp group for coordinating work among cleaning and moving staff.",
+      "overview": "WP Appen is a mobile app for workers in cleaning, moving and similar services. Workers mark when they are available, receive work orders, accept them directly and complete them in the app.",
+      "problem": "The company coordinated everything through one large WhatsApp group, which cost managers and coordinators a lot of time. They wanted a proper system for handling availability and orders.",
+      "myRole": "I owned research and design from start to finish, then handled QA and worked closely with the developers. I also made small styling changes in code myself.",
+      "process": "I interviewed workers and managers to understand the existing workflow in detail. Many workers were not comfortable with technology, so I designed the flow to follow their current way of working as closely as possible. I added step-by-step guides that users can switch on when they need help. To test, workers used a dummy copy of the app during their normal work.",
+      "keyFeatures": [
+        "Workers mark their availability.",
+        "Workers see and accept orders directly, so coordinators no longer message people individually.",
+        "Toggleable step-by-step guides for users who are less comfortable with technology."
+      ],
+      "outcome": "The app went live, and workers responded positively in the final stages. It was in use for too short a time to capture measurable results before it was shut down.",
+      "metrics": [],
+      "tools": ["Figma", "React Native", "Gluestack"]
+    },
+    {
+      "id": "time-logging-app",
+      "title": "Time Logging App",
+      "role": "Product Designer",
+      "type": "Mobile app",
+      "summary": "A simple check-in and check-out app for office and remote workers that replaced a third-party tool.",
+      "overview": "A time and location logging app for office workers. Employees check in when they start and check out when they leave. Managers, payroll and employees can see working hours and location.",
+      "problem": "The previous third-party app had no error handling when something went wrong, such as a wrongly logged time. It had no location data for remote workers, and it did not warn users who moved away while still checked in or remind them to check in on arrival at the office.",
+      "myRole": "I owned research and design from start to finish and worked with the development team.",
+      "process": "I interviewed office workers and remote workers separately about the old app, since their needs differed. I also used the app myself to get a feel for the flow. The app is used three times a day, in the morning, at lunch and in the evening, so users' input pointed toward keeping it simple, quick and predictable. Testing involved employees running a full test day followed by an interview. Once the beta was stable I used it daily to find issues from front end to back end.",
+      "keyFeatures": [
+        "Check-in and check-out with working time and location visible to employees, managers and payroll.",
+        "Error handling for wrongly logged time.",
+        "Location data for remote workers.",
+        "Notifications when you move away while still checked in, and a reminder to check in on arrival at the office."
+      ],
+      "outcome": "Because salary cannot be wrong, the rollout ran side by side with the old app for a full month to make sure payroll had no issues. The transition was completed without problems.",
+      "metrics": [
+        { "label": "Parallel rollout period", "value": "1 month" }
+      ],
+      "tools": ["Figma", "React Native"]
+    },
+    {
+      "id": "provento",
+      "title": "Provento",
+      "role": "Web Designer and Brand Designer",
+      "type": "Branding and website",
+      "summary": "A logotype, design language and website for a new company that connects customers with services across its sister companies.",
+      "overview": "Provento was a newly founded company working with cleaning, moving and construction workers. Through several sister companies it matched customers with the services they needed, and could cross-sell, for example by offering cleaning at a lower price after a move.",
+      "problem": "The founders wanted a logo, a design language and a website.",
+      "myRole": "I created the brand identity and designed the website, and handed it off to a freelance developer to build.",
+      "process": "I started by talking to the founders to understand their vision for the brand. The logotype is a \"P\" for Provento, built from interlocking rings that represent the several companies working together under one roof. I delivered a logotype and a brand guideline for the company to use. For the website handoff, I provided a Figma design with assets and an interactive prototype that defined the interactions.",
+      "keyFeatures": [
+        "Logotype: a \"P\" built from interlocking rings.",
+        "Brand guideline.",
+        "Website design with an interactive prototype, handed off to a freelance developer."
+      ],
+      "outcome": "The website launched and the company used the branding and website for as long as it operated. The company has since closed due to bankruptcy.",
+      "metrics": [],
+      "tools": ["Figma", "Adobe Illustrator"]
+    },
+    {
+      "id": "wp-tech",
+      "title": "WP Tech",
+      "role": "Web Designer and Brand Designer",
+      "type": "Branding and website",
+      "summary": "A brand identity and website for a digital agency inside a larger company group.",
+      "overview": "WP Tech was a digital agency within a group of companies. It mostly built software for its sister companies, and also sold development and design services to outside clients. The website had to speak to both audiences.",
+      "problem": "The agency's owners needed a complete identity and website, starting from scratch with only their vision as a guide.",
+      "myRole": "I designed the brand and the website, and built the website together with the agency's front-end developer.",
+      "process": "I chose a direction that feels technical and professional: clean straight lines, GT Walsheim as a clear sans-serif typeface, and blue as the primary color. The owners were happy with the result.",
+      "keyFeatures": [
+        "Clean, straight-lined visual identity.",
+        "GT Walsheim typography.",
+        "Blue as the primary color for a professional feel.",
+        "Website designed and built together with the agency's front-end developer."
+      ],
+      "outcome": "The website launched and served the agency until the company closed due to bankruptcy.",
+      "metrics": [],
+      "tools": ["Figma", "Adobe Illustrator"]
+    },
+    {
+      "id": "stormer",
+      "title": "Stormer",
+      "role": "Designer and Developer (personal project)",
+      "type": "Web app",
+      "summary": "A web app that generated realistic design briefs for junior designers without real clients.",
+      "overview": "Stormer was a personal project for myself and other junior designers who had little or nothing in their portfolio. The goal was to generate design briefs as close to real-life specifications as possible. Users chose whether they wanted to design for mobile, web or both, and the app produced a brief through a simple ChatGPT integration.",
+      "problem": "As a junior designer, I ran into an idea drought. I wanted something more concrete to design against than loose ideas.",
+      "myRole": "I did everything: concept, design and development. As the app was built first for myself, I did no user research or interviews.",
+      "process": "",
+      "keyFeatures": [
+        "Choose to design for mobile, web or both.",
+        "A realistic design brief generated through a ChatGPT integration."
+      ],
+      "outcome": "Stormer launched around the time ChatGPT was released, and I took it down when I could no longer afford the API costs as a student. As AI tools became more capable, a dedicated app added little over simply asking an AI assistant directly. The project taught me to build and ship an AI-powered product end to end, and also how to judge when a product has run its course.",
+      "metrics": [],
+      "tools": ["Web app", "ChatGPT API"]
+    }
+  ]
+}

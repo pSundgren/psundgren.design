@@ -39,15 +39,21 @@ export const projects = [
       presentationSections: ["mockups"],
       relatedProjectIds: ["wp_appen", "alrik-drive"],
       featured: true,
-    }
+    },
   ),
-  createProject("alrik-drive", "/alrik-drive", "Design Engineer", alrikDriveData, {
-    cover: alrikDriveCover,
-    coverAlt: "Alrik Drive mobile application",
-    presentationSections: ["typography", "colors", "mockups"],
-    relatedProjectIds: ["wp_appen", "alrik-cockpit"],
-    featured: true,
-  }),
+  createProject(
+    "alrik-drive",
+    "/alrik-drive",
+    "Design Engineer",
+    alrikDriveData,
+    {
+      cover: alrikDriveCover,
+      coverAlt: "Alrik Drive mobile application",
+      presentationSections: ["typography", "colors", "mockups"],
+      relatedProjectIds: ["wp_appen", "alrik-cockpit"],
+      featured: true,
+    },
+  ),
   createProject("wp_appen", "/wp_appen", "Product Designer", wpAppenData, {
     cover: wpAppenCover,
     coverAlt: "WP Appen mobile application",
@@ -97,5 +103,5 @@ export const projects = [
 ];
 
 export const projectsById = Object.fromEntries(
-  projects.map((project) => [project.id, project])
+  projects.map((project) => [project.id, project]),
 );

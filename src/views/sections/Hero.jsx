@@ -51,35 +51,58 @@ export const Hero = () => {
               <SVG variant="sign" fill="#17171720" height={"42px"} />
             </div>
           </div>
-          {/* <RevealStaggeredInView motionClass="flex flex-row gap-x-10 pt-8">
-            <p className="text-sm text-neutral-50">PRODUCT DESIGNER</p>
-            <p className="text-sm text-neutral-50">DESIGN ENGINEER</p>
-          </RevealStaggeredInView> */}
         </div>
       </div>
     </Section>
   );
 };
 
-export const CatalogueHero = ({ title, desc, roles, img }) => {
+export const CatalogueHero = ({
+  title,
+  desc,
+  roles = [],
+  tools = [],
+  cover,
+  coverAlt,
+}) => {
+  const itemList = [
+    ...roles,
+    ...(roles.length > 0 && tools.length > 0 ? ["|"] : []),
+    ...tools,
+  ];
   return (
     <Section p="pt-[196px] pb-36">
       <RevealStaggeredInView motionClass="flex flex-col text-center w-full items-center justify-center space-y-6">
+        <img
+          src={cover}
+          alt={coverAlt}
+          className="block w-full aspect-auto object-cover object-left-top rounded-xl shadow-md mb-8"
+        />
         <h1 className="text-3xl text-neutral-900 max-w-[800px]">{title}</h1>
         <h2 className="text-lg text-neutral-500 max-w-[800px]">{desc}</h2>
       </RevealStaggeredInView>
       <RevealStaggeredInView
         stagger={0.2}
-        motionClass="flex flex-row flex-wrap items-center justify-center gap-6 "
+        motionClass="flex flex-row flex-wrap items-center justify-center gap-4"
       >
-        {roles.map((role) => (
-          <p
-            key={role}
-            className="bg-neutral-100 text-neutral-500 px-4 py-2 rounded-lg text-xs whitespace-nowrap"
-          >
-            {role}
-          </p>
-        ))}
+        {itemList.map((item, index) =>
+          item === "|" ? (
+            <span
+              key={`separator-${index}`}
+              className="text-neutral-400 text-2xl px-4"
+              aria-hidden="true"
+            >
+              |
+            </span>
+          ) : (
+            <p
+              key={`item-${index}`}
+              className="bg-neutral-100 text-neutral-500 px-4 py-2 rounded-lg text-xs whitespace-nowrap"
+            >
+              {item}
+            </p>
+          ),
+        )}
       </RevealStaggeredInView>
     </Section>
   );
