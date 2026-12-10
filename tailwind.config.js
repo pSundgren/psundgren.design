@@ -17,9 +17,7 @@ module.exports = {
         "dm-sans": "DM Sans",
       },
       backgroundImage: {
-        waves: "url('./assets/images/waves_gray.jpg')",
         "black-texture": "url('./assets/images/black_bg.jpg')",
-        dotted: "url('./assets/images/tiled-background.jpg')",
       },
       height: {
         "90vh": "calc(100vh * 0.9)",

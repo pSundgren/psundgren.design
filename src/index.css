@@ -15,7 +15,7 @@
 @font-face {
   font-family: Aeonik-Regular;
   src: local("Aeonik-Regular") format("truetype"),
-    url("/public/fonts/Aeonik-Regular.ttf") format("truetype");
+    url("./assets/fonts/Aeonik-Regular.ttf") format("truetype");
 }
 
 @font-face {
