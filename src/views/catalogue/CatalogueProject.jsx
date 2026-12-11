@@ -10,6 +10,9 @@ import {
   RevealStaggeredInView,
   RevealEqualInView,
 } from "../../components/common/Reveal";
+import processIcon from "../../assets/svgs/process-icon.svg";
+import myRoleIcon from "../../assets/svgs/my-role-icon.svg";
+import problemIcon from "../../assets/svgs/the-problem-icon.svg";
 
 const presentationComponents = {
   logo: Logo,
@@ -37,25 +40,44 @@ const CatalogueProject = ({ project }) => {
       <Section p="py-36">
         <div className="flex flex-col lg:space-y-14 space-y-24 justify-between align-center w-[80%] mx-auto">
           <RevealEqualInView motionClass="flex flex-col lg:flex-row w-full mx-auto">
-            <p className="text-neutral-500 font-secondary my-2 text-2xl w-[600px] whitespace-pre-line">
-              The Problem
-            </p>
+            <div className="flex flex-row w-[600px] my-2 justify-start align-center space-x-6">
+              <img
+                src={problemIcon}
+                alt=""
+                className="w-10 h-10 -translate-y-1"
+              />
+              <p className="text-neutral-500 font-secondary text-lg">
+                The Problem
+              </p>
+            </div>
             <p className="text-2xl text-neutral-900 whitespace-pre-line w-full">
               {page.problem}
             </p>
           </RevealEqualInView>
           <RevealEqualInView motionClass="flex flex-col lg:flex-row w-full mx-auto space-y-3">
-            <p className="text-neutral-500 font-secondary text-2xl w-[600px] my-2">
-              My Role
-            </p>
+            <div className="flex flex-row w-[600px] my-2 justify-start align-center space-x-6">
+              <img
+                src={myRoleIcon}
+                alt=""
+                className="w-10 h-10 -translate-y-1"
+              />
+              <p className="text-neutral-500 font-secondary text-lg">My Role</p>
+            </div>
             <p className="text-2xl text-neutral-900 whitespace-pre-line w-full">
               {page.myRole}
             </p>
           </RevealEqualInView>
           <RevealEqualInView motionClass="flex flex-col lg:flex-row w-full mx-auto space-y-3">
-            <p className="text-neutral-500 font-secondary text-2xl w-[600px] my-2">
-              The Process
-            </p>
+            <div className="flex flex-row w-[600px] my-2 justify-start align-center space-x-6">
+              <img
+                src={processIcon}
+                alt=""
+                className="w-10 h-10 -translate-y-1"
+              />
+              <p className="text-neutral-500 font-secondary text-lg">
+                The Process
+              </p>
+            </div>
             <p className="text-2xl text-neutral-900 whitespace-pre-line w-full">
               {page.process}
             </p>
