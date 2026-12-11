@@ -2,7 +2,7 @@
   "page": {
     "title": "Alrik Cockpit - a new way for a TMS to scale with expontential customer growth",
     "desc": "Alrik started small, with customers that handled around 10 orders daily. As the compant grew, so did the amount of orders the customers needed to handle. This is the project that made Alrik adapt to that growth.",
-    "roles": ["UX & UI Design", "Front-end Development"],
+    "roles": ["Product Design", "Front-end Development"],
     "type": "SaaS web app",
     "summary": "A new planning interface that made a construction logistics platform work for companies with large fleets and high order volumes.",
     "overview": "Alrik is a web-based SaaS product for construction logistics. Cockpit is the redesigned interface for the planners who coordinate deliveries. It brings every order, driver and route into one view and uses AI to guide planners toward the best delivery option.",

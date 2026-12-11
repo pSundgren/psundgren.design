@@ -2,12 +2,7 @@
   "page": {
     "title": "Time logging app — efficient time logging and absence management for seamless workplace administration",
     "desc": "With capability gaps with external products, a company decided to develop the product themselves. An app for employees to log and manage their work hours, sick leave, and vacation.",
-    "roles": [
-      "Reaserch",
-      "Usability Testing",
-      "UX & UI Design",
-      "Front-end Development"
-    ],
+    "roles": ["Product Design", "Front-end Development"],
     "role": "Product Designer",
     "type": "Mobile app",
     "summary": "A simple check-in and check-out app for office and remote workers that replaced a third-party tool.",

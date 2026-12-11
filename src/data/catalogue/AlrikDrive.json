@@ -2,12 +2,7 @@
   "page": {
     "title": "Alrik Drive - a mobile app for construction logistics drivers for a TMS company",
     "desc": "As the TMS company Alrik is expanding their users and services, they needed to replace a third-party app for drivers to fully manage the data and be able to improve usability and increase use range of the app.",
-    "roles": [
-      "Reaserch",
-      "Usability Testing",
-      "UX & UI Design",
-      "App Development"
-    ],
+    "roles": ["Product Design", "App Development"],
     "type": "Mobile app",
     "summary": "A custom mobile app that gives drivers their routes from Alrik Cockpit and replaced a third-party app.",
     "overview": "Alrik Drive is the driver-facing companion to Cockpit. Drivers see their previous, current and upcoming delivery routes, complete deliveries, and report problems from the field.",
