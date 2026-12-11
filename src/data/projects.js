@@ -12,7 +12,7 @@ import alrikDriveCover from "../assets/images/project_images/alrik-drive.jpeg";
 import proventoCover from "../assets/images/project_images/provento/provento_imagery_2.jpeg";
 import stormerCover from "../assets/images/project_images/stormer/stormer_mockup.jpeg";
 import timeLogCover from "../assets/images/project_images/time_logger.jpeg";
-import twicemeCover from "../assets/images/project_images/twiceme.jpg";
+import twicemeCover from "../assets/images/project_images/twiceme/twiceme.jpeg";
 import wpAppenCover from "../assets/images/project_images/wp_appen.jpeg";
 import wpTechCover from "../assets/images/project_images/wp_tech.jpeg";
 
@@ -39,6 +39,7 @@ export const projects = [
       presentationSections: ["mockups"],
       relatedProjectIds: ["wp_appen", "alrik-drive"],
       featured: true,
+      markAsRelevant: true,
     },
   ),
   createProject(
@@ -52,6 +53,7 @@ export const projects = [
       presentationSections: ["typography", "colors", "mockups"],
       relatedProjectIds: ["wp_appen", "alrik-cockpit"],
       featured: true,
+      markAsRelevant: true,
     },
   ),
   createProject("wp_appen", "/wp_appen", "Product Designer", wpAppenData, {
@@ -59,6 +61,13 @@ export const projects = [
     coverAlt: "WP Appen mobile application",
     presentationSections: ["typography", "colors", "mockups"],
     relatedProjectIds: ["alrik-drive", "provento"],
+    featured: true,
+  }),
+  createProject("time_log", "/time_log", "Product Designer", timeLogData, {
+    cover: timeLogCover,
+    coverAlt: "Time logging application",
+    presentationSections: ["typography", "colors", "mockups"],
+    relatedProjectIds: ["alrik-drive", "alrik-cockpit"],
     featured: true,
   }),
   createProject("provento", "/provento", "Company Branding", proventoData, {
@@ -70,6 +79,15 @@ export const projects = [
     showResearch: false,
     featured: true,
   }),
+  createProject("twiceme", "/twiceme", "Product Designer", twicemeData, {
+    cover: twicemeCover,
+    coverAlt: "Twiceme personal safety application",
+    presentationSections: ["mockups"],
+    relatedProjectIds: [],
+    showResearch: false,
+    ending: "contact",
+    featured: true,
+  }),
   createProject("wp_tech", "/wp_tech", "Company Branding", wpTechData, {
     cover: wpTechCover,
     coverAlt: "WP Tech visual identity",
@@ -78,27 +96,12 @@ export const projects = [
     showResearch: false,
     featured: true,
   }),
-  createProject("time_log", "/time_log", "Product Designer", timeLogData, {
-    cover: timeLogCover,
-    coverAlt: "Time logging application",
-    presentationSections: ["typography", "colors", "mockups"],
-    relatedProjectIds: ["alrik-drive", "alrik-cockpit"],
-    featured: true,
-  }),
   createProject("stormer", "/stormer", "Personal Project", stormerData, {
     cover: stormerCover,
     coverAlt: "Stormer application mockup",
     presentationSections: ["logo", "colors", "mockups", "typography"],
     relatedProjectIds: ["alrik-drive", "alrik-cockpit"],
     featured: true,
-  }),
-  createProject("twiceme", "/twiceme", "Product Designer", twicemeData, {
-    cover: twicemeCover,
-    coverAlt: "Twiceme personal safety application",
-    presentationSections: ["logo", "typography", "colors", "mockups"],
-    relatedProjectIds: [],
-    showResearch: false,
-    ending: "contact",
   }),
 ];
 

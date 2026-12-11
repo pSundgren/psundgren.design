@@ -74,10 +74,13 @@ const ProjectCard = ({ project, index }) => {
                 alt={project.coverAlt}
                 className="aspect-auto object-cover object-left-top transition-all duration-500 ease-out lg:group-hover:scale-105"
               />
-              {project.role && (
-                <span className="absolute rounded-md bottom-4 left-4 py-2.5 px-2 text-xs bg-neutral-700/30 text-neutral-50 font-primary backdrop-blur-sm">
-                  {project.role}
-                </span>
+              {project.markAsRelevant && (
+                <div className="absolute rounded-md bottom-4 left-4 py-2.5 px-2 text-xs bg-neutral-700/30 backdrop-blur-sm">
+                  <div className="bg-emerald-300 w-2 h-2 rounded-full mr-2 inline-block shadow shadow-emerald-300/50" />
+                  <span className="text-neutral-50 font-primary">
+                    Most relevant
+                  </span>
+                </div>
               )}
             </div>
             <div className="flex flex-col space-y-3">

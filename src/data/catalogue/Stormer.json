@@ -1,6 +1,6 @@
 {
   "page": {
-    "title": "Stormer — an AI-powered tool for aspiring designers and developers",
+    "title": "Stormer — a web app that generated realistic design briefs for junior designers without real clients.",
     "desc": "A website that generates lifelike app concept, echoing the dynamics of authentic projects. To mirror real-world client demands and to allow aspiring designers and developers to gain practical insight of their liking.",
     "roles": ["Development", "UI Design"],
     "role": "Designer and Developer (personal project)",

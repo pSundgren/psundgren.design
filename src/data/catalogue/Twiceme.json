@@ -1,15 +1,24 @@
 {
   "page": {
-    "title": "Twiceme Technology — shaping a brands visual identity and strategy for the future",
+    "title": "Twiceme Technology — a redesign that turned a \"download and forget\" safety app into one people want to open, through easy onboarding and a collection of their own gear.",
     "desc": "Diving deep into stakeholders demands and user behaviour, a strategy for a personal safety company was created to increase user engagement and pave the way for the companys' product development.",
-    "overview": "The twICEme app is a tool to use together with personal protective equipment enhanced with Twiceme’s NFC—technology to directly upload medical information to the equipment. If an accident occurs, the twICEme app can be used by first responders to scan the protective equipment in order to get medical information when the injured person cannot speak for themselves.\n\nThe redesign was based on data from three different user groups; common user, rescuers, and construction foremen. The data was used to create wireframes in a parallel design process. These wireframes was then made into hi—fi prototypes that was used in A/B—testing.",
-    "duration": "6 months",
-    "roles": [
-      "UX & UI Design",
-      "Design Systems",
-      "Design Strategy",
-      "Data—driven Personas",
-      "Product Strategy"
-    ]
+    "roles": ["Product Design", "Product Strategy"],
+    "role": "Product Designer",
+    "type": "Mobile app",
+    "summary": "A mobile app that replaced a busy WhatsApp group for coordinating work among cleaning and moving staff.",
+    "overview": "Twiceme is a hardware-enabled SaaS (HE SaaS) company that works with personal safety equipment brands such as POC, Oakley and Studson. Its approach uses low-tech solutions to deliver high-tech safety features, so that people can help one another when it matters most. Anyone who uses personal safety equipment is a potential user. In the app, users store their medical data against their equipment so it is available in an emergency.",
+    "problem": "The app was small and, as I called it, \"passive\": users would download it, upload their medical data and never open it again unless there was an emergency. For the technology to succeed, Twiceme needed word of mouth and users who were excited to use the app. The goal was to make it an active app that was engaging and rewarding to return to.",
+    "myRole": "I owned research and design and worked closely with the developers, including QA.",
+    "process": "I interviewed skiers and mountain bikers, and combined their input with the usage data the head of product had already collected. I started with an overall UX improvement to make the app feel cleaner and more modern. I then worked through the user's first experience: an easy onboarding with animated guides that show how the app works, and a medical data form split into several short steps instead of one long form. The partner brands did not shape the design. My job was to make sure their helmets displayed the Twiceme logo correctly.",
+    "keyFeatures": [
+      "A cleaner, more modern app.",
+      "Animated onboarding and guides that explain how it works.",
+      "A medical data form in short, manageable steps.",
+      "The ability to \"collect\" their equipment by selecting what they own and uploading their data.",
+      "A page for each piece of equipment with how long it is safe to use and safety details, plus the option to buy a replacement helmet at a discount from the same brand."
+    ],
+    "outcome": "Engagement went up and the user base grew over time. We believe the redesign contributed, but the marketing and sales teams deserve credit too, since more helmets sold with the technology meant more users, which makes the redesign's effect hard to isolate.",
+    "metrics": [],
+    "tools": ["Figma", "Adobe Illustrator", "React Native", "Gluestack"]
   }
 }

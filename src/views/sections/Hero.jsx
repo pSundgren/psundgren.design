@@ -6,6 +6,7 @@ import PFP from "../../assets/images/pontus-sundgren.webp";
 import Section from "../../components/common/Section";
 import SVG from "../../assets/svgs/SVG";
 import { RevealStaggeredInView } from "../../components/common/Reveal";
+import Gluestack from "../../assets/images/gluestack.svg";
 
 export const Hero = () => {
   const [index, setIndex] = React.useState(0);
@@ -89,8 +90,11 @@ export const CatalogueHero = ({
       "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/framer/framer-original.svg",
     "React Native":
       "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
-    Gluestack:
-      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gluestack/gluestack-original.svg",
+    Gluestack: Gluestack,
+    Claude:
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg",
+    Replit:
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/replit/replit-original.svg",
   };
   return (
     <Section p="pt-[196px] pb-36">

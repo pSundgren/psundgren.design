@@ -1,6 +1,6 @@
 {
   "page": {
-    "title": "Alrik Drive - a mobile app for construction logistics drivers for a TMS company",
+    "title": "Alrik Drive - a custom mobile app that gives drivers their routes from Alrik Cockpit and replaced a third-party app.",
     "desc": "As the TMS company Alrik is expanding their users and services, they needed to replace a third-party app for drivers to fully manage the data and be able to improve usability and increase use range of the app.",
     "roles": ["Product Design", "App Development"],
     "type": "Mobile app",
@@ -22,6 +22,6 @@
       { "label": "Routes without issues", "value": "~90% (up from ~60%)" },
       { "label": "Third-party app retired", "value": "4 months ahead of plan" }
     ],
-    "tools": ["Figma", "React Native", "TypeScript"]
+    "tools": ["Figma", "React Native", "TypeScript", "Claude"]
   }
 }
