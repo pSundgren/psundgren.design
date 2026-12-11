@@ -111,14 +111,17 @@ const CatalogueProject = ({ project }) => {
       </Section>
       <Section p="py-36">
         <div className="flex flex-col lg:flex-row lg:space-y-0 space-y-14 justify-between align-center">
-          <div className="w-full max-w-[800px] text-center mx-auto space-y-3">
+          <RevealStaggeredInView
+            stagger={0.3}
+            motionClass="w-full max-w-[800px] text-center mx-auto space-y-6"
+          >
             <p className="text-neutral-500 font-secondary text-lg">
               Outcome & Metrics
             </p>
             <p className="text-2xl text-neutral-900 whitespace-pre-line">
               {page.outcome}
             </p>
-          </div>
+          </RevealStaggeredInView>
         </div>
       </Section>
       <div className="pt-36" />

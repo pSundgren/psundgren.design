@@ -7,7 +7,6 @@ import { spring, useVariants } from "./utils/cursor";
 /* Views */
 import Navbar from "./components/Navbar.jsx";
 import Footer from "./components/Footer.jsx";
-import ScrollToTop from "./utils/scrollToTop.jsx";
 
 function App({ children }) {
   const [cursorVariant, changeCursorVariant] = useState("default");
@@ -33,14 +32,13 @@ function App({ children }) {
       className="App font-primary scroll-smooth size-full bg-repeat bg-[url(./circle-ellipsis.svg)] bg-[length:56px_56px]"
       ref={ref}
     >
-      <ScrollToTop />
       <motion.div
         variants={variants}
         className="circle invisible lg:visible"
         animate={cursorVariant}
         transition={spring}
       />
-      <Navbar fill={scrollPosition <= 500 ? "light" : "dark"} />
+      <Navbar />
       {children}
       <Footer />
     </div>
