@@ -1,5 +1,6 @@
 {
   "page": {
+    "date": 2025,
     "title": "Alrik Cockpit - a new planning interface that made a construction logistics platform work for companies with large fleets and high order volumes.",
     "desc": "Alrik started small, with customers that handled around 10 orders daily. As the compant grew, so did the amount of orders the customers needed to handle. This is the project that made Alrik adapt to that growth.",
     "roles": ["Product Design", "Front-end Development"],

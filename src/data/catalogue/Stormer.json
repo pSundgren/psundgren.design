@@ -1,5 +1,6 @@
 {
   "page": {
+    "date": 2023,
     "title": "Stormer — a web app that generated realistic design briefs for junior designers without real clients.",
     "desc": "A website that generates lifelike app concept, echoing the dynamics of authentic projects. To mirror real-world client demands and to allow aspiring designers and developers to gain practical insight of their liking.",
     "roles": ["Development", "UI Design"],
@@ -16,6 +17,6 @@
     ],
     "outcome": "Stormer launched around the time ChatGPT was released, and I took it down when I could no longer afford the API costs as a student. As AI tools became more capable, a dedicated app added little over simply asking an AI assistant directly. The project taught me to build and ship an AI-powered product end to end, and also how to judge when a product has run its course.",
     "metrics": [],
-    "tools": ["Figma", "React", "TypeScript"]
+    "tools": ["Figma", "React", "TypeScript", "Tailwind"]
   }
 }

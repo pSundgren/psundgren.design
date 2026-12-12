@@ -1,5 +1,6 @@
 {
   "page": {
+    "date": 2024,
     "title": "WP Appen — a mobile app that replaced a busy WhatsApp group for coordinating work among cleaning and moving staff.",
     "desc": "Field workers use the app to accept, confirm, conduct, and complete service requests such as home cleaning or moving services. The app supports everything from auditing information to sending invoices to customers to allow the field workers to go from a problematic to a streamlined process.",
     "roles": ["Product Design", "Front-end Development"],
@@ -17,6 +18,6 @@
     ],
     "outcome": "The app went live, and workers responded positively in the final stages. It was in use for too short a time to capture measurable results before it was shut down.",
     "metrics": [],
-    "tools": ["Figma", "React Native", "Gluestack"]
+    "tools": ["Figma", "React Native", "Gluestack", "Tailwind"]
   }
 }

@@ -1,5 +1,6 @@
 {
   "page": {
+    "date": 2024,
     "title": "Time logging app — a simple check-in and check-out app for office and remote workers that replaced a third-party tool.",
     "desc": "With capability gaps with external products, a company decided to develop the product themselves. An app for employees to log and manage their work hours, sick leave, and vacation.",
     "roles": ["Product Design", "Front-end Development"],
@@ -18,6 +19,6 @@
     ],
     "outcome": "Because salary cannot be wrong, the rollout ran side by side with the old app for a full month to make sure payroll had no issues. The transition was completed without problems.",
     "metrics": [{ "label": "Parallel rollout period", "value": "1 month" }],
-    "tools": ["Figma", "React Native", "TypeScript"]
+    "tools": ["Figma", "React Native", "TypeScript", "Tailwind"]
   }
 }

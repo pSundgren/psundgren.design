@@ -94,6 +94,9 @@ const ProjectCard = ({ project, index }) => {
               <p className="text-gray-600 lg:text-gray-400 lg:group-hover:text-gray-700 transition-all duration-500 ease-out">
                 {project.description}
               </p>
+              <p className="text-gray-600 lg:text-gray-400 lg:group-hover:text-gray-700 transition-all duration-500 ease-out text-xs">
+                {project.page.date}
+              </p>
             </div>
           </div>
         </RevealEqualInView>

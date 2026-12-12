@@ -7,6 +7,7 @@ import Section from "../../components/common/Section";
 import SVG from "../../assets/svgs/SVG";
 import { RevealStaggeredInView } from "../../components/common/Reveal";
 import Gluestack from "../../assets/images/gluestack.svg";
+import Tailwind from "../../assets/svgs/tailwind.svg";
 
 export const Hero = () => {
   const [index, setIndex] = React.useState(0);
@@ -61,6 +62,7 @@ export const Hero = () => {
 };
 
 export const CatalogueHero = ({
+  date,
   title,
   desc,
   roles = [],
@@ -95,6 +97,7 @@ export const CatalogueHero = ({
       "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg",
     Replit:
       "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/replit/replit-original.svg",
+    Tailwind: Tailwind,
   };
   return (
     <Section p="pt-[196px] pb-36">
@@ -104,6 +107,7 @@ export const CatalogueHero = ({
           alt={coverAlt}
           className="block w-full aspect-auto object-cover object-left-top rounded-xl shadow-md mb-8"
         />
+        <p className="text-gray-500 text-sm">{date}</p>
         <h1 className="text-3xl text-neutral-900 max-w-[800px]">{title}</h1>
         <h2 className="text-lg text-neutral-500 max-w-[800px]">{desc}</h2>
       </RevealStaggeredInView>

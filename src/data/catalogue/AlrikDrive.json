@@ -1,5 +1,6 @@
 {
   "page": {
+    "date": 2025,
     "title": "Alrik Drive - a custom mobile app that gives drivers their routes from Alrik Cockpit and replaced a third-party app.",
     "desc": "As the TMS company Alrik is expanding their users and services, they needed to replace a third-party app for drivers to fully manage the data and be able to improve usability and increase use range of the app.",
     "roles": ["Product Design", "App Development"],

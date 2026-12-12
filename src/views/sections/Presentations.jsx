@@ -51,7 +51,8 @@ import alrik_drive_mockup_2 from "../../assets/images/project_images/alrik_drive
 import alrik_drive_mockup_3 from "../../assets/images/project_images/alrik_drive/alrik-drive-side-by-side.jpeg";
 
 /* TWICEME MOCKUP IMAGES */
-import twiceme_mockup_1 from "../../assets/images/project_images/twiceme/twiceme.jpeg";
+import twiceme_mockup_1 from "../../assets/images/project_images/twiceme/twiceme_2.jpeg";
+import twiceme_mockup_2 from "../../assets/images/project_images/twiceme/twiceme_1.jpeg";
 
 /* PROJECT COLORS */
 const WP_TECH = [
@@ -627,7 +628,7 @@ export const Mockups = ({ type }) => {
               Mockups
             </h1>
             <div className="space-y-8">
-              <RevealEqualInView>
+              <RevealStaggeredInView motionClass="flex flex-col justify-center items-center gap-y-6">
                 <div className="inline-block overflow-hidden rounded-xl shadow">
                   <img
                     src={twiceme_mockup_1}
@@ -635,7 +636,14 @@ export const Mockups = ({ type }) => {
                     className="scale-150 lg:scale-100 transition-all duration-500 ease-out"
                   />
                 </div>
-              </RevealEqualInView>
+                <div className="inline-block overflow-hidden rounded-xl shadow ">
+                  <img
+                    src={twiceme_mockup_2}
+                    alt="Twiceme Mockup"
+                    className="scale-150 lg:scale-100 transition-all duration-500 ease-out"
+                  />
+                </div>
+              </RevealStaggeredInView>
             </div>
           </div>
         </Section>

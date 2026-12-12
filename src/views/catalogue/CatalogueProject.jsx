@@ -30,6 +30,7 @@ const CatalogueProject = ({ project }) => {
   return (
     <section id={project.id}>
       <CatalogueHero
+        date={page.date}
         title={page.title}
         desc={page.overview}
         tools={page.tools}

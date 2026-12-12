@@ -12,7 +12,7 @@ import alrikDriveCover from "../assets/images/project_images/alrik-drive.jpeg";
 import proventoCover from "../assets/images/project_images/provento/provento_imagery_2.jpeg";
 import stormerCover from "../assets/images/project_images/stormer/stormer_mockup.jpeg";
 import timeLogCover from "../assets/images/project_images/time_logger.jpeg";
-import twicemeCover from "../assets/images/project_images/twiceme/twiceme.jpeg";
+import twicemeCover from "../assets/images/project_images/twiceme/twiceme_2.jpeg";
 import wpAppenCover from "../assets/images/project_images/wp_appen.jpeg";
 import wpTechCover from "../assets/images/project_images/wp_tech.jpeg";
 
@@ -56,6 +56,15 @@ export const projects = [
       markAsRelevant: true,
     },
   ),
+  createProject("provento", "/provento", "Company Branding", proventoData, {
+    cover: proventoCover,
+    coverAlt: "Provento brand imagery",
+    heroDescription: proventoData.page.overview,
+    presentationSections: ["logo", "typography", "colors", "mockups"],
+    relatedProjectIds: ["alrik-drive", "alrik-cockpit"],
+    showResearch: false,
+    featured: true,
+  }),
   createProject("wp_appen", "/wp_appen", "Product Designer", wpAppenData, {
     cover: wpAppenCover,
     coverAlt: "WP Appen mobile application",
@@ -70,10 +79,9 @@ export const projects = [
     relatedProjectIds: ["alrik-drive", "alrik-cockpit"],
     featured: true,
   }),
-  createProject("provento", "/provento", "Company Branding", proventoData, {
-    cover: proventoCover,
-    coverAlt: "Provento brand imagery",
-    heroDescription: proventoData.page.overview,
+  createProject("wp_tech", "/wp_tech", "Company Branding", wpTechData, {
+    cover: wpTechCover,
+    coverAlt: "WP Tech visual identity",
     presentationSections: ["logo", "typography", "colors", "mockups"],
     relatedProjectIds: ["alrik-drive", "alrik-cockpit"],
     showResearch: false,
@@ -83,16 +91,7 @@ export const projects = [
     cover: twicemeCover,
     coverAlt: "Twiceme personal safety application",
     presentationSections: ["mockups"],
-    relatedProjectIds: [],
-    showResearch: false,
-    ending: "contact",
-    featured: true,
-  }),
-  createProject("wp_tech", "/wp_tech", "Company Branding", wpTechData, {
-    cover: wpTechCover,
-    coverAlt: "WP Tech visual identity",
-    presentationSections: ["logo", "typography", "colors", "mockups"],
-    relatedProjectIds: ["alrik-drive", "alrik-cockpit"],
+    relatedProjectIds: ["alrik-cockpit", "alrik-drive"],
     showResearch: false,
     featured: true,
   }),

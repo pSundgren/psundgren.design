@@ -1,8 +1,9 @@
 {
   "page": {
+    "date": 2024,
     "title": "WP Tech — a brand identity and website for a digital agency inside a larger company group.",
     "desc": "A complete rebranding of a full—solution tech agency. The project covered setting up a visual identity for the agency, logo and graphical design, UX/UI design for a new website.",
-    "roles": ["Company Branding", "Web Design"],
+    "roles": ["Company Branding", "Web Design", "Web Development"],
     "role": "Web Designer and Brand Designer",
     "type": "Branding and website",
     "summary": "A brand identity and website for a digital agency inside a larger company group.",
@@ -18,7 +19,7 @@
     ],
     "outcome": "The website launched and served the agency until the company closed due to bankruptcy.",
     "metrics": [],
-    "tools": ["Figma", "Adobe Illustrator"],
+    "tools": ["Figma", "Adobe Illustrator", "Tailwind", "React", "TypeScript"],
     "break": []
   }
 }
