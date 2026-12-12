@@ -20,7 +20,7 @@ export const RevealEqualInView = ({
       filter: "blur(0px)",
       transition: {
         ease: easeInOut,
-        delay: delay ? delay : 0.6,
+        delay: delay ? delay : 0.3,
         duration: duration ? duration : 0.8,
       },
     },
